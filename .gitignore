@@ -1,0 +1,18 @@
+# Large model artefacts (download from Kaggle Output tab)
+*.pt
+*.pth
+*.npy
+*.safetensors
+
+# Image caches created while the notebook runs
+cache_*.npy
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

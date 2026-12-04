@@ -1,0 +1,59 @@
+{
+  "summary": [
+    {
+      "Model": "ViT-B/16",
+      "Params (M)": 85.8,
+      "Train time (min)": 20.6,
+      "Inference (ms/img)": 14.92,
+      "Macro ROC-AUC": 0.7855132287667415,
+      "Macro Precision": 0.25614877030494715,
+      "Macro Recall": 0.3603051876934482,
+      "Macro F1": 0.28909206115307995,
+      "Label-wise Accuracy": 0.8779580514812583,
+      "Screen ROC-AUC": 0.7073908130126649,
+      "Screen Accuracy": 0.6738552898890452,
+      "Screen Precision": 0.6675436606940349,
+      "Screen Recall": 0.9352399110263743,
+      "Screen F1": 0.7790365272631021
+    },
+    {
+      "Model": "DenseNet-121",
+      "Params (M)": 7.0,
+      "Train time (min)": 32.4,
+      "Inference (ms/img)": 15.58,
+      "Macro ROC-AUC": 0.7890221603966205,
+      "Macro Precision": 0.25540354601219345,
+      "Macro Recall": 0.350481044635357,
+      "Macro F1": 0.28969078483855404,
+      "Label-wise Accuracy": 0.884987609671154,
+      "Screen ROC-AUC": 0.6989409835158014,
+      "Screen Accuracy": 0.6690889201437724,
+      "Screen Precision": 0.6687572590011615,
+      "Screen Recall": 0.9148395297108357,
+      "Screen F1": 0.7726784755770263
+    },
+    {
+      "Model": "MobileNetV2",
+      "Params (M)": 2.2,
+      "Train time (min)": 15.2,
+      "Inference (ms/img)": 5.43,
+      "Macro ROC-AUC": 0.7140609012987057,
+      "Macro Precision": 0.1784637857093314,
+      "Macro Recall": 0.3611954265749407,
+      "Macro F1": 0.21621800092055404,
+      "Label-wise Accuracy": 0.8237475721652937,
+      "Screen ROC-AUC": 0.6601187649091357,
+      "Screen Accuracy": 0.6506094702297234,
+      "Screen Precision": 0.6543776706973361,
+      "Screen Recall": 0.9148395297108357,
+      "Screen F1": 0.7629926059417486
+    }
+  ],
+  "config": {
+    "train": 40000,
+    "val": 5000,
+    "test": 25596,
+    "epochs": 5,
+    "img_size": 224
+  }
+}
