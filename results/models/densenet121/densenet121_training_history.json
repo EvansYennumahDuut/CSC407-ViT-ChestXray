@@ -1,0 +1,47 @@
+{
+  "config": {
+    "model": "densenet121",
+    "lr": 0.0001,
+    "epochs": 5,
+    "batch_size": 64,
+    "img_size": 224,
+    "train_samples": 40000,
+    "val_samples": 5000,
+    "weight_decay": 0.05,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.266,
+      "val_loss": 0.1405,
+      "val_macro_auc": 0.7862
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1394,
+      "val_loss": 0.1338,
+      "val_macro_auc": 0.8151
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1323,
+      "val_loss": 0.1311,
+      "val_macro_auc": 0.8317
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1258,
+      "val_loss": 0.1302,
+      "val_macro_auc": 0.8355
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1214,
+      "val_loss": 0.1307,
+      "val_macro_auc": 0.8354
+    }
+  ],
+  "best_epoch": 4,
+  "train_minutes": 32.4
+}

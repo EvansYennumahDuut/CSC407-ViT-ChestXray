@@ -1,0 +1,43 @@
+{
+  "model": "mobilenetv2",
+  "display_name": "MobileNetV2",
+  "source": "Kaggle run 377410981 (2x NVIDIA T4)",
+  "macro_roc_auc": 0.7140609012987057,
+  "macro_precision": 0.1784637857093314,
+  "macro_recall": 0.3611954265749407,
+  "macro_f1": 0.21621800092055404,
+  "label_wise_accuracy": 0.8237475721652937,
+  "per_disease_roc_auc": {
+    "Atelectasis": 0.7058357040433895,
+    "Cardiomegaly": 0.7851584723854657,
+    "Effusion": 0.7674528646824597,
+    "Infiltration": 0.656583287965639,
+    "Mass": 0.6793137501468108,
+    "Nodule": 0.6453001308542351,
+    "Pneumonia": 0.6288831181726833,
+    "Pneumothorax": 0.7792299076853695,
+    "Consolidation": 0.6762412245903651,
+    "Edema": 0.7928411845837162,
+    "Emphysema": 0.7431470851880303,
+    "Fibrosis": 0.7286212424172238,
+    "Pleural_Thickening": 0.6856593392026462,
+    "Hernia": 0.7225853062638454,
+    "MEAN": 0.7140609012987057
+  },
+  "screening": {
+    "roc_auc": 0.6601187649091357,
+    "accuracy": 0.6506094702297234,
+    "precision": 0.6543776706973361,
+    "recall": 0.9148395297108357,
+    "f1": 0.7629926059417486
+  },
+  "params_M": 2.2,
+  "inference_ms_per_image": 5.43,
+  "train_minutes": 15.2,
+  "n_test": 25596,
+  "best_epoch": 5,
+  "best_val_macro_auc": 0.7695,
+  "img_size": 224,
+  "train_samples": 40000,
+  "pretrained": true
+}

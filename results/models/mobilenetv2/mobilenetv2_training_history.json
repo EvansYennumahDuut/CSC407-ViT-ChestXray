@@ -1,0 +1,47 @@
+{
+  "config": {
+    "model": "mobilenetv2",
+    "lr": 0.0001,
+    "epochs": 5,
+    "batch_size": 64,
+    "img_size": 224,
+    "train_samples": 40000,
+    "val_samples": 5000,
+    "weight_decay": 0.05,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3214,
+      "val_loss": 0.1522,
+      "val_macro_auc": 0.7114
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1511,
+      "val_loss": 0.1451,
+      "val_macro_auc": 0.7412
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1454,
+      "val_loss": 0.142,
+      "val_macro_auc": 0.7633
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1424,
+      "val_loss": 0.1413,
+      "val_macro_auc": 0.7673
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1405,
+      "val_loss": 0.1409,
+      "val_macro_auc": 0.7695
+    }
+  ],
+  "best_epoch": 5,
+  "train_minutes": 15.2
+}

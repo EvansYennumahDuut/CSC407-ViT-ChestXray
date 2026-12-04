@@ -8,3 +8,4 @@ matplotlib
 pillow
 tqdm
 jinja2
+tabulate

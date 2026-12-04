@@ -1,0 +1,47 @@
+{
+  "config": {
+    "model": "vit_b16",
+    "lr": 3e-05,
+    "epochs": 5,
+    "batch_size": 64,
+    "img_size": 224,
+    "train_samples": 40000,
+    "val_samples": 5000,
+    "weight_decay": 0.05,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1654,
+      "val_loss": 0.1417,
+      "val_macro_auc": 0.7734
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1414,
+      "val_loss": 0.1371,
+      "val_macro_auc": 0.8066
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1343,
+      "val_loss": 0.133,
+      "val_macro_auc": 0.8209
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1281,
+      "val_loss": 0.1322,
+      "val_macro_auc": 0.8223
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1217,
+      "val_loss": 0.132,
+      "val_macro_auc": 0.8212
+    }
+  ],
+  "best_epoch": 4,
+  "train_minutes": 20.6
+}

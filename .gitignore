@@ -16,3 +16,21 @@ __pycache__/
 Thumbs.db
 desktop.ini
 ~$*
+
+# Outputs of train.py / evaluate.py / compare.py / eda.py
+runs/
+cache/
+
+# Python environments and bytecode
+*.py[cod]
+.venv/
+venv/
+
+# Outputs of train.py / evaluate.py / compare.py / eda.py
+runs/
+cache/
+
+# Python environments and bytecode
+*.py[cod]
+.venv/
+venv/
